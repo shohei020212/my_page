@@ -3,44 +3,54 @@
   <head>
     <meta charset="UTF-8">
     <title>Publications</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lang.js"></script>
   </head>
   <body>
     <div id="header"></div>
     
     <main>
         <section id="publications">
-            <h2>Publications</h2>
+            <h2><span data-lang="ja">論文</span><span data-lang="en">Publications</span></h2>
             <h3>~ 2025</h3>
-            <ul>
-                <ol reversed>
-                    <li>Yuta Nakanishi, Tamihisa Ohta, Tsuyoshi Iizuka, Daisuke Kishi, <strong>Shohei Noda</strong>, Takeya Shida, Rui Ueda, Takuya Sato (2025) <br> 
-                    Divergence and shift in the migratory life history of a salmonid fish during the transition to a new environment <br>
-                    <span style="float:left;"><a href="https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/oik.10981"><i>Oikos</i></a></span>
-                    </li>
-                    <br><br>
-                    <li><strong>Shohei Noda</strong>, Rui Ueda, Tatsuya Tanaka, Kotaro Shirai, Daisuke Kishi, Takuya Sato (2024) <br> 
+            <ol class="pub-list" reversed>
+                <li>
+                    <div class="pub-tags">
+                        <span class="pub-tag pub-tag-reviewed"><span data-lang="ja">査読有り</span><span data-lang="en">Peer-reviewed</span></span>
+                        <span class="pub-tag pub-tag-first"><span data-lang="ja">筆頭著者</span><span data-lang="en">First author</span></span>
+                    </div>
+                    <strong>Shohei Noda</strong>, Tetsuya Akita, Rui Ueda, Takafumi Katsumura, Yasuyuki Hashiguchi, Hirohiko Takeshima, Takuya Sato (2025) <br>
                     Optimal SNP filtering strategies for pedigree reconstruction: A case study with wild red‐spotted masu salmon population <br>
-                    <span style="float:left;"><a href="https://esj-journals.onlinelibrary.wiley.com/doi/10.1002/1438-390X.12192"><i>Population Ecology</i></a></span>
-                    </li>
-                    <br><br>
-                    <li><strong>Shohei Noda</strong>, Rui Ueda, Tatsuya Tanaka, Kotaro Shirai, Daisuke Kishi, Takuya Sato (2021) <br> 
-                    Anadromous red‐spotted masu salmon (<i>Oncorhynchus masouishikawae</i>), a southernmost sea‐migration form of salmonid, displays low variation in both age at seaward migration and sea age <br>
-                    <span style="float:left;"><a href="https://onlinelibrary.wiley.com/doi/10.1111/jfb.14818"><i>Journal of Fish Biology</i></a></span>
-                    </li>
-                    <br><br>
-                </ol>
-            </ul>
+                    <a href="https://esj-journals.onlinelibrary.wiley.com/doi/10.1002/1438-390X.12192"><i>Population Ecology</i></a> 67(2): 125–139
+                </li>
+                <li>
+                    <div class="pub-tags">
+                        <span class="pub-tag pub-tag-reviewed"><span data-lang="ja">査読有り</span><span data-lang="en">Peer-reviewed</span></span>
+                    </div>
+                    Yuta Nakanishi, Tamihisa Ohta, Tsuyoshi Iizuka, Daisuke Kishi, <strong>Shohei Noda</strong>, Takeya Shida, Rui Ueda, Takuya Sato (2025) <br>
+                    Divergence and shift in the migratory life history of a salmonid fish during the transition to a new environment <br>
+                    <a href="https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/oik.10981"><i>Oikos</i></a> 2025(2): e10981
+                </li>
+                <li>
+                    <div class="pub-tags">
+                        <span class="pub-tag pub-tag-reviewed"><span data-lang="ja">査読有り</span><span data-lang="en">Peer-reviewed</span></span>
+                        <span class="pub-tag pub-tag-first"><span data-lang="ja">筆頭著者</span><span data-lang="en">First author</span></span>
+                    </div>
+                    <strong>Shohei Noda</strong>, Rui Ueda, Tatsuya Tanaka, Kotaro Shirai, Daisuke Kishi, Takuya Sato (2021) <br>
+                    Anadromous red‐spotted masu salmon (<i>Oncorhynchus masou ishikawae</i>), a southernmost sea‐migration form of salmonid, displays low variation in both age at seaward migration and sea age <br>
+                    <a href="https://onlinelibrary.wiley.com/doi/10.1111/jfb.14818"><i>Journal of Fish Biology</i></a> 99(4): 1497–1502
+                </li>
+            </ol>
         </section>
     </main>
 
     <div id="footer"></div>
 
     <script>
-      fetch("./header.html")
+      fetch("./components/header.html")
         .then((response) => response.text())
         .then((data) => document.querySelector("#header").innerHTML = data);
-      fetch("./footer.html")
+      fetch("./components/footer.html")
         .then((response) => response.text())
         .then((data) => document.querySelector("#footer").innerHTML = data);
     </script>

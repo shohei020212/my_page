@@ -3,48 +3,95 @@
   <head>
     <meta charset="UTF-8">
     <title>Programing</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lang.js"></script>
   </head>
   <body>
     <div id="header"></div>
-    
+
     <main>
-        <section id="pipelines">
-        <h2>Pipelines</h2>
-        <h3>Genomics | ゲノム解析</h3>
-        <ol>
-            <li>
-                <span style="float:left"><a href="genomics_1.html">QC, Trimming, Alingment and SNP calling (Stacks)</a></span> <br>
-                Fastqデータのクオリティコントロール、フィルタリング、参照ゲノム配列へのアライメント、SNP抽出を実施できます. <br>
-                <span class="keyword"><small>genomics</small></span>
-                <span class="keyword"><small>dna-seq</small></span>
-                <span class="keyword"><small>snp</small></span> <br>
-                <span class="keyword"><small>nextflow</small></span>
-                <span class="keyword"><small>docker</small></span>
-                <span class="keyword"><small>fastqc</small></span>
-                <span class="keyword"><small>trimmomatic</small></span>
-                <span class="keyword"><small>bwa</small></span>
-                <span class="keyword"><small>samtools</small></span>
-                <span class="keyword"><small>stacks</small></span>
-            </li>
-        </ol>
-        <h3>Transcriptome | トランスクリプトーム解析</h3>
-        <ol>
-            <li>
-              <span style="float:left"><a href="">QC, Trimming, Alingment and Expression Count</a></span> <br>
-                Fastqデータのクオリティコントロール、フィルタリング、参照ゲノム配列へのアライメント、遺伝子発現の定量を実施できます. <br>
-            </li>
-        </ol>
-        </section>
+      <section id="repositories">
+        <h2><span data-lang="ja">リポジトリ</span><span data-lang="en">Repositories</span></h2>
+        <p data-lang="ja">GitHubで公開している解析パイプライン・ツールを紹介します.
+          すべてのリポジトリは <a href="https://github.com/shohei020212">github.com/shohei020212</a> から見られます.</p>
+        <p data-lang="en">Analysis pipelines and tools I have published on GitHub.
+          All repositories are available at <a href="https://github.com/shohei020212">github.com/shohei020212</a>.</p>
+
+        <h3><span data-lang="ja">ゲノム解析</span><span data-lang="en">Genomics</span></h3>
+
+        <article class="repo-card">
+          <div class="repo-head">
+            <a class="repo-name" href="https://github.com/shohei020212/proj_wakayama_omi_pedigree_analysis">proj_wakayama_omi_pedigree_analysis</a>
+            <span class="repo-badge">Public</span>
+          </div>
+          <p class="repo-desc" data-lang="ja">
+            SNP calling・フィルタリング・家系（血縁）推定までを一括で実行する、再現可能な解析パイプラインです.
+            NextflowとDockerで構築しており、サンプルシート（CSV）を用意するだけで複数サンプルをまとめて処理できます.
+          </p>
+          <p class="repo-desc" data-lang="en">
+            A reproducible pipeline that runs SNP calling, filtering and pedigree reconstruction end to end.
+            Built with Nextflow and Docker, it processes many samples in one run from a simple samplesheet (CSV).
+          </p>
+
+          <ol class="repo-flow">
+            <li><span data-lang="ja">FASTQ修復</span><span data-lang="en">Repair FASTQ</span><small>BBMap</small></li>
+            <li><span data-lang="ja">リードQC</span><span data-lang="en">Read QC</span><small>FastQC / MultiQC</small></li>
+            <li><span data-lang="ja">アダプター除去</span><span data-lang="en">Adapter trimming</span><small>Trimmomatic</small></li>
+            <li><span data-lang="ja">アライメント</span><span data-lang="en">Alignment</span><small>BWA-MEM / SAMtools</small></li>
+            <li><span data-lang="ja">変異検出</span><span data-lang="en">Variant calling</span><small>bcftools / GATK / FreeBayes</small></li>
+            <li><span data-lang="ja">フィルタリング</span><span data-lang="en">Filtering</span><small>VCFtools</small></li>
+            <li><span data-lang="ja">家系推定</span><span data-lang="en">Pedigree reconstruction</span><small>sequoia</small></li>
+          </ol>
+
+          <div class="repo-meta">
+            <span><span class="lang-dot" style="background:#3ac486"></span>Nextflow</span>
+            <span><span class="lang-dot" style="background:#89e051"></span>Bash</span>
+            <span><span class="lang-dot" style="background:#3572a5"></span>Python</span>
+            <span><span class="lang-dot" style="background:#198ce7"></span>R</span>
+            <span><span class="lang-dot" style="background:#384d54"></span>Docker</span>
+          </div>
+        </article>
+
+        <h3><span data-lang="ja">データ準備</span><span data-lang="en">Data preparation</span></h3>
+
+        <article class="repo-card">
+          <div class="repo-head">
+            <a class="repo-name" href="https://github.com/shohei020212/nextflow-data-prep-pipeline">nextflow-data-prep-pipeline</a>
+            <span class="repo-badge">Public</span>
+          </div>
+          <p class="repo-desc" data-lang="ja">
+            シーケンスデータの取得・クオリティチェック・ゲノムインデックス作成を自動化するパイプラインです.
+            SRAアクセッションやURLを指定するだけで、リードと参照配列（FASTA/GTF）をダウンロードし、STARインデックスまで作成します.
+            必要なツールはDockerコンテナで自動的に用意されるため、NextflowとDockerがあれば実行できます.
+          </p>
+          <p class="repo-desc" data-lang="en">
+            A pipeline that automates sequencing data retrieval, quality control and genome indexing.
+            Given an SRA accession or a URL, it downloads the reads and the reference files (FASTA/GTF) and builds a STAR index.
+            All tools run in Docker containers, so only Nextflow and Docker need to be installed.
+          </p>
+
+          <ol class="repo-flow">
+            <li><span data-lang="ja">データ取得</span><span data-lang="en">Data import</span><small>sra-tools / FASTA・GTF</small></li>
+            <li><span data-lang="ja">リードQC</span><span data-lang="en">Read QC</span><small>FastQC</small></li>
+            <li><span data-lang="ja">インデックス作成</span><span data-lang="en">Genome indexing</span><small>STAR</small></li>
+          </ol>
+
+          <div class="repo-meta">
+            <span><span class="lang-dot" style="background:#3ac486"></span>Nextflow</span>
+            <span><span class="lang-dot" style="background:#89e051"></span>Bash</span>
+            <span><span class="lang-dot" style="background:#384d54"></span>Docker</span>
+          </div>
+        </article>
+      </section>
     </main>
 
     <div id="footer"></div>
 
     <script>
-      fetch("./header.html")
+      fetch("./components/header.html")
         .then((response) => response.text())
         .then((data) => document.querySelector("#header").innerHTML = data);
-      fetch("./footer.html")
+      fetch("./components/footer.html")
         .then((response) => response.text())
         .then((data) => document.querySelector("#footer").innerHTML = data);
     </script>

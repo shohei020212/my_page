@@ -1,0 +1,175 @@
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+header {
+  position: relative;
+  background: #005f8f;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  padding-left: 0;
+}
+nav li {
+  display: inline;
+  margin-right: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+h2, h3 {
+  color: #005f8f;
+}
+span a {
+  color: #007acc;
+  text-decoration: underline;
+}
+footer {
+  text-align: center;
+  padding: 10px 0;
+  background: #eee;
+  color: #555;
+}
+.keyword small {
+  font-size: 0.8em;
+  color: #005f8f;
+  background: rgb(236, 237, 240);
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin: 0 2px;
+}
+
+/* ---- Repository cards (programing.html) ---- */
+.repo-card {
+  border: 1px solid #d8dee4;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 16px 0 24px;
+  background: #fff;
+}
+.repo-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.repo-name {
+  font-size: 1.15em;
+  font-weight: bold;
+  color: #007acc;
+  text-decoration: none;
+  word-break: break-all;
+}
+.repo-name:hover { text-decoration: underline; }
+.repo-badge {
+  font-size: 0.75em;
+  color: #57606a;
+  border: 1px solid #d8dee4;
+  border-radius: 999px;
+  padding: 0 8px;
+}
+.repo-desc { line-height: 1.7; }
+.repo-flow {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  counter-reset: step;
+}
+.repo-flow li {
+  counter-increment: step;
+  background: #f0f6fa;
+  border-left: 3px solid #005f8f;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.9em;
+}
+.repo-flow li::before {
+  content: counter(step) ". ";
+  color: #005f8f;
+  font-weight: bold;
+}
+.repo-flow li small {
+  display: block;
+  color: #57606a;
+  font-size: 0.8em;
+}
+.repo-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.85em;
+  color: #57606a;
+}
+.lang-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+/* ---- Language switch ---- */
+html:not([data-current-lang="en"]) [data-lang="en"],
+html[data-current-lang="en"] [data-lang="ja"] {
+  display: none;
+}
+.lang-toggle {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  padding: 2px 12px;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+.lang-toggle:hover {
+  background: #fff;
+  color: #005f8f;
+}
+
+/* ---- Publications ---- */
+.pub-list li {
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.pub-list a { color: #007acc; }
+.pub-tags { margin-bottom: 4px; }
+.pub-tag {
+  display: inline-block;
+  font-size: 0.75em;
+  font-weight: bold;
+  border-radius: 4px;
+  padding: 1px 8px;
+  margin-right: 4px;
+}
+.pub-tag-reviewed {
+  color: #005f8f;
+  background: #e3f0f7;
+}
+.pub-tag-first {
+  color: #fff;
+  background: #005f8f;
+}

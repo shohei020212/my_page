@@ -3,20 +3,28 @@
   <head>
     <meta charset="UTF-8">
     <title>About</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lang.js"></script>
   </head>
   <body>
     <div id="header"></div>
     
     <main>
         <section id="profile">
-        <h2>Profile</h2>
-        <img src="profile.jpeg" alt="プロフィール写真" style="max-width:200px; border-radius:10px;">
-        <h3>Shohei K. Noda | 野田 祥平</h3>
+        <h2><span data-lang="ja">プロフィール</span><span data-lang="en">Profile</span></h2>
+        <img src="images/profile.jpeg" alt="Shohei K. Noda" style="max-width:200px; border-radius:10px;">
+        <h3><span data-lang="ja">野田 祥平</span><span data-lang="en">Shohei K. Noda</span></h3>
         <ul>
-            <strong>職名：</strong>研究開発職 (Bioinfomatician) <br>
+            <span data-lang="ja">
+            <strong>職名：</strong>研究開発職 (Bioinformatician) <br>
             <strong>学位：</strong>修士 (理学)<br>
             <strong>メール：</strong>snoda2108[@]gmail.com <br><br>
+            </span>
+            <span data-lang="en">
+            <strong>Position: </strong>R&amp;D (Bioinformatician) <br>
+            <strong>Degree: </strong>M.Sc. <br>
+            <strong>Email: </strong>snoda2108[@]gmail.com <br><br>
+            </span>
             <a href="https://github.com/shohei020212" target="_blank" aria-label="GitHub">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="max-width:30px;">
                     <!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
@@ -26,33 +34,79 @@
         </ul>
         </section>
 
+        <section id="research">
+        <h3><span data-lang="ja">研究内容</span><span data-lang="en">Research</span></h3>
+        <p data-lang="ja">
+            バイオインフォマティクスを専門とし、最近はシングルセル解析・空間トランスクリプトーム解析・マルチオミクス解析に力を入れています.
+            Chromium scRNA-seq、Xenium、Visium、CosMx、Stereo-seq、CODEX などのデータを扱い、動物・植物・微生物など様々な生物を対象にデータ解析を行っています.
+            大学院では、サケ科魚類（アマゴ）を対象に、ゲノム情報を用いた家系分析から生活史の多様性と個体群動態を研究しました.
+        </p>
+        <p data-lang="en">
+            I am a bioinformatician currently focusing on single-cell, spatial transcriptomics and multi-omics analysis.
+            I work with data from platforms such as Chromium scRNA-seq, Xenium, Visium, CosMx, Stereo-seq and CODEX, and analyze a wide range of organisms, including animals, plants and microbes.
+            In graduate school, I studied life-history diversity and population dynamics of salmonid fish (amago salmon) through genome-based pedigree analysis.
+        </p>
+        </section>
+
         <section id="experience">
-        <h3>Experience | 経歴</h3>
-        <ul>
+        <h3><span data-lang="ja">経歴</span><span data-lang="en">Experience</span></h3>
+        <ul data-lang="ja">
             2025年 - 現在：会社員・研究開発職 <br>
             2022年 - 2025年：学振特別研究員(DC1) <br>
             2022年 - 2025年：京都大学 理学研究科 生物科学専攻 博士課程 <br>
             2020年 - 2022年：神戸大学 理学研究科 生物学専攻 修士課程 <br>
             2016年 - 2020年：東海大学 海洋学部 海洋生物学科 <br>
         </ul>
+        <ul data-lang="en">
+            2025 - present: Research &amp; Development, private company <br>
+            2022 - 2025: JSPS Research Fellow (DC1) <br>
+            2022 - 2025: Doctoral Program, Division of Biological Science, Graduate School of Science, Kyoto University <br>
+            2020 - 2022: Master's Program, Department of Biology, Graduate School of Science, Kobe University <br>
+            2016 - 2020: Department of Marine Biology, School of Marine Science and Technology, Tokai University <br>
+        </ul>
         </section>
     
         <section id="keywords">
-        <h3>Keywords | キーワード</h3>
+        <h3><span data-lang="ja">キーワード</span><span data-lang="en">Keywords</span></h3>
         <ul>
-            <dt>
-                <strong>生活史変異</strong> / <strong>家系分析</strong> / <strong>ゲノム</strong> / 個体群動態 / サケ科魚類
+            <dt data-lang="en">
+                <strong>Single-cell analysis</strong> / <strong>Spatial transcriptomics</strong> / <strong>Multi-omics analysis</strong>
                 <br><br>
-                <strong>ゲノム解析</strong> / トランスクリプトーム解析 / エピゲノム解析 / シングルセル解析
+                Genome analysis / Transcriptome analysis / Epigenome analysis
                 <br><br>
-                Linux / R / Python / Docker / Nextflow 
+                Chromium scRNA-seq / Xenium / Visium / CosMx / Stereo-seq / CODEX
+                <br><br>
+                Animals / Plants / Microbes
+                <br><br>
+                Life-history variation / Pedigree analysis / Population dynamics / Salmonid fishes
+                <br><br>
+                Linux / Bash / R / Python / Docker / Nextflow
+            </dt>
+            <dt data-lang="ja">
+                <strong>シングルセル解析</strong> / <strong>空間トランスクリプトーム解析</strong> / <strong>マルチオミクス解析</strong>
+                <br><br>
+                ゲノム解析 / トランスクリプトーム解析 / エピゲノム解析
+                <br><br>
+                Chromium scRNA-seq / Xenium / Visium / CosMx / Stereo-seq / CODEX
+                <br><br>
+                動物 / 植物 / 微生物
+                <br><br>
+                生活史変異 / 家系分析 / 個体群動態 / サケ科魚類
+                <br><br>
+                Linux / Bash / R / Python / Docker / Nextflow
             </dt>
         </ul>
         </section>
     
         <section id="funds">
-        <h3>Research funds | 研究費獲得履歴</h3>
-        <ul>
+        <h3><span data-lang="ja">研究費獲得履歴</span><span data-lang="en">Research funds</span></h3>
+        <ul data-lang="en">
+            2023 - 2025 | JSPS KAKENHI Grant-in-Aid for JSPS Fellows: "Stabilizing mechanisms of population dynamics emerging from life-history diversity in amago salmon, based on pedigree analysis"
+            <br><br>
+            2023 - 2024 | MEXT KAKENHI Grant-in-Aid for Scientific Research on Innovative Areas, Platform for Advanced Genome Science (PAGS)
+            <br><br>
+        </ul>
+        <ul data-lang="ja">
             2023 - 2025年 | 日本学術振興会 科学研究費助成事業 特別研究員奨励費「家系分析に基づく、アマゴの生活史多様性が創発する個体群動態の安定化機構の解明」
             <br><br>
             2023 - 2024年 | 文部科学省 科学研究費助成事業 新学術領域研究『学術研究支援基盤形成』 先進ゲノム支援」（先進ゲノム解析研究推進プラットフォーム）
@@ -64,10 +118,10 @@
     <div id="footer"></div>
 
     <script>
-      fetch("./header.html")
+      fetch("./components/header.html")
         .then((response) => response.text())
         .then((data) => document.querySelector("#header").innerHTML = data);
-      fetch("./footer.html")
+      fetch("./components/footer.html")
         .then((response) => response.text())
         .then((data) => document.querySelector("#footer").innerHTML = data);
     </script>
