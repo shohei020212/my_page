@@ -22,7 +22,11 @@
     
     <main>
       <section>
-        <p align="center"><img src="images/picture_1.JPG" alt="" style="width:100%; height:100%;"></p>
+        <!-- Slideshow: to add a photo, put it in images/ and add one <img> line below. -->
+        <div class="slideshow">
+          <img src="images/moutain_1.jpg" alt="筑波山 (2025)">
+          <img src="images/moutain_2.jpg" alt="立山 (2025)">
+        </div>
         <p align="center" data-lang="ja">バイオインフォマティクスをテーマに研究活動をしています.<br>
           最近はシングルセル解析・空間トランスクリプトーム解析・マルチオミクス解析に力を入れ、<br>
           動物・植物・微生物など様々な生物のデータ解析に取り組んでいます.</p>
@@ -34,6 +38,7 @@
 
     <div id="footer"></div>
 
+    <script src="js/slideshow.js"></script>
     <script>
       fetch("./components/header.html")
         .then((response) => response.text())
