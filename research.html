@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>Research</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lang.js"></script>
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main>
+      <section id="research-themes">
+        <h2><span data-lang="ja">研究内容</span><span data-lang="en">Research</span></h2>
+
+        <!-- One <article class="research-card"> per theme. Copy a block to add a theme. -->
+        <article class="research-card">
+          <h3><span data-lang="ja">家系分析のためのSNPフィルタリング</span><span data-lang="en">SNP filtering for pedigree reconstruction</span></h3>
+          <figure>
+            <a href="images/research/noda_etal_2025.webp"><img src="images/research/noda_etal_2025.webp" width="2000" height="1885" alt="Reconstructed pedigree, number of offspring per year, and lifetime reproductive success"></a>
+            <figcaption>
+              <span data-lang="ja">(a) 再構築した家系図、(b) 年ごとの子の数、(c) 生涯繁殖成功度.</span><span data-lang="en">(a) Reconstructed pedigree, (b) number of offspring per year, (c) lifetime reproductive success.</span><br>
+              <span data-lang="ja">出典：</span><span data-lang="en">Source: </span>Noda et al. (2025) <i>Population Ecology</i>,
+              <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+            </figcaption>
+          </figure>
+          <p data-lang="ja">
+            家系情報は、生態学や進化学の研究に欠かせません. ゲノムデータから家系を正確に推定するには、SNPの数と質（マイナーアレル頻度、コールレート）のバランスが重要ですが、最適な条件を検証した実例は限られていました.
+            本研究では、アマゴ（<i>Oncorhynchus masou ishikawae</i>）の野生集団を対象に、SNPの選別条件が親子判定と家系分析に与える影響を調べました.
+            親子関係はどの条件でもほぼ完全に判定できた一方、全きょうだい・半きょうだいの推定では、中間的な条件で選別したSNPセットが良い結果を示しました.
+          </p>
+          <p data-lang="en">
+            Pedigrees are essential for studying ecology and evolution. Reconstructing them accurately from genomic data requires balancing the number of SNPs against their quality (minor allele frequency and call rate), but few studies had tested which balance works best in practice.
+            We examined how SNP filtering affects parentage assignment and pedigree reconstruction in a wild population of red-spotted masu salmon (<i>Oncorhynchus masou ishikawae</i>).
+            Parentage assignment was nearly complete under every filter, whereas SNP sets filtered at intermediate thresholds performed well for identifying full and half siblings.
+          </p>
+          <p class="research-paper">
+            <span data-lang="ja">論文：</span><span data-lang="en">Paper: </span><a href="https://doi.org/10.1002/1438-390X.12192">Noda et al. (2025) <i>Population Ecology</i> 67(2): 125–139</a>
+          </p>
+        </article>
+
+        <article class="research-card">
+          <h3><span data-lang="ja">サツキマスの回遊パターン</span><span data-lang="en">Migration patterns of anadromous red-spotted masu salmon</span></h3>
+          <figure>
+            <a href="images/research/noda_etal_2021.webp"><img src="images/research/noda_etal_2021.webp" width="1264" height="1734" alt="Smolt age in the Nagara and Ohta Rivers, fork length distributions, and otolith Sr:Ca ratios"></a>
+            <figcaption>
+              <span data-lang="ja">(a) 長良川と太田川におけるスモルト年齢の構成、(b) 尾叉長の分布、(c) 耳石のSr:Ca比.</span><span data-lang="en">(a) Smolt age composition in the Nagara and Ohta Rivers, (b) fork length distributions, (c) otolith Sr:Ca ratios.</span><br>
+              <span data-lang="ja">出典：</span><span data-lang="en">Source: </span>Noda et al. (2021) <i>Journal of Fish Biology</i>
+            </figcaption>
+          </figure>
+          <p data-lang="ja">
+            サツキマスは、アマゴ（<i>Oncorhynchus masou ishikawae</i>）のうち海へ下る降海型です. 本研究では、日本の2河川で、海へ下る年齢と海で過ごす期間の変異を調べました.
+            降海した個体の95%（81個体）は0歳で海へ下り、1歳での降海はまれでした（4個体）. また、海での滞在を調べた22個体はすべて1年以内に川へ戻っていました.
+            回遊パターンの変異が小さいことから、サツキマスは環境変動に対して脆弱である可能性が高いと考えられます.
+          </p>
+          <p data-lang="en">
+            Some red-spotted masu salmon (<i>Oncorhynchus masou ishikawae</i>) migrate to the sea. We examined variation in the age at which these anadromous fish go to sea, and in how long they stay there, in two Japanese rivers.
+            Most fish (95%, n = 81) migrated at age 0, and age-1 migrants were rare (n = 4). All 22 fish examined for their return migration came back within a year.
+            With so little variation in migration patterns, the anadromous form is likely vulnerable to environmental fluctuations.
+          </p>
+          <p class="research-paper">
+            <span data-lang="ja">論文：</span><span data-lang="en">Paper: </span><a href="https://doi.org/10.1111/jfb.14818">Noda et al. (2021) <i>Journal of Fish Biology</i> 99(4): 1497–1502</a>
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script>
+      fetch("./components/header.html")
+        .then((response) => response.text())
+        .then((data) => document.querySelector("#header").innerHTML = data);
+      fetch("./components/footer.html")
+        .then((response) => response.text())
+        .then((data) => document.querySelector("#footer").innerHTML = data);
+    </script>
+
+  </body>
+</html>

@@ -2,3 +2,6 @@
 .Rhistory
 *.pptx
 images/originals/
+images/research/*.tif
+images/research/*.pdf
+images/research/*.png

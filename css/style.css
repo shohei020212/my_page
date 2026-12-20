@@ -219,3 +219,27 @@ html[data-current-lang="en"] [data-lang="ja"] {
   background: #005f8f;
   color: #fff;
 }
+
+/* ---- Research themes (research.html) ---- */
+.research-card {
+  border: 1px solid #d8dee4;
+  border-radius: 8px;
+  padding: 4px 20px 12px;
+  margin: 16px 0 24px;
+}
+.research-card p { line-height: 1.7; }
+.research-card a { color: #007acc; }
+.research-card figure { margin: 0 0 16px; }
+.research-card figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.research-card figcaption {
+  margin-top: 6px;
+  font-size: 0.8em;
+  color: #57606a;
+  text-align: center;
+}
+.research-paper { font-size: 0.9em; }
